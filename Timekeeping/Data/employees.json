@@ -1,0 +1,79 @@
+[
+  {
+    "Id": 1,
+    "Name": "Jenard Magpali",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 2,
+    "Name": "Alexander Blantupas",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 3,
+    "Name": "Markk Randell Bertos",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 4,
+    "Name": "Elfren Coloma",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 5,
+    "Name": "Zeith Lazo",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 6,
+    "Name": "Karys Cellar",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 7,
+    "Name": "Jessica Naval",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 8,
+    "Name": "Shaniah Andres",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 9,
+    "Name": "Wyatt Flores",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 10,
+    "Name": "Juztn Sy",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  },
+  {
+    "Id": 11,
+    "Name": "Lourd Cruz",
+    "Department": "",
+    "HourlyRate": 0.0,
+    "Active": true
+  }
+]
